@@ -1,0 +1,14 @@
+numpy
+opencv-python
+pillow
+msgpack-rpc-python
+tornado==4.5.3
+backports.ssl_match_hostname
+airsim
+chromadb
+sentence-transformers
+pydantic
+python-dotenv
+requests
+pynng
+cryptography
